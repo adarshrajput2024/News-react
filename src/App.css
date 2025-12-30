@@ -1,0 +1,10 @@
+.main {
+  min-height: 100vh;
+  width: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+  background-color: #eef2f5;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
